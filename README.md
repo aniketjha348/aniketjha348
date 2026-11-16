@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1220,55:1D4ED8,100:2563EB&text=Aniket%20Jha&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Development%20%7C%20DevOps%20%7C%20Cloud&descAlignY=60&descSize=18" width="100%" alt="Aniket Jha — Software Development, DevOps and Cloud" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1220,55:1D4ED8,100:2563EB&text=Aniket%20Jha&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Development%20%7C%20DevOps%20%7C%20Cloud&descAlignY=58&descSize=18" width="100%" alt="Aniket Jha profile banner" />
 
 <h3> MCA Candidate • Software Developer • DevOps & Cloud Learner </h3>
 
@@ -51,6 +51,20 @@ I care about not just writing code, but also understanding how it is packaged, d
 ## Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🤖 <a href="https://github.com/aniketjha348/repomate">RepoMate</a></h3>
+      <p>An evidence-first AI contribution app that analyzes a repository task, builds a cited plan, produces a code or documentation patch, and reports real verification results. Includes a Next.js workspace and a FastAPI backend.</p>
+      <strong>Focus:</strong>
+      <ul>
+        <li>AI-assisted repository analysis and contribution planning</li>
+        <li>Evidence-grounded patches and documentation</li>
+        <li>Sandboxed verification with honest test receipts</li>
+        <li>Next.js, TypeScript, FastAPI, Docker, and CI/CD</li>
+      </ul>
+      <a href="https://github.com/aniketjha348/repomate"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore RepoMate repository" /></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🔁 <a href="https://github.com/aniketjha348/Vele-CI-CD">Vele-CI-CD</a></h3>
@@ -113,7 +127,7 @@ I care about not just writing code, but also understanding how it is packaged, d
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=aniketjha348&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="175" alt="GitHub statistics" />
+      <img src="https://github-readme-stats.vercel.app/api?username=aniketjha348&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="175" alt="GitHub stats" />
     </td>
     <td>
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketjha348&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="175" alt="Most used languages" />
@@ -133,7 +147,7 @@ I’m always open to connecting with people working in software development, clo
 
 <div align="center">
 
-<a href="https://github.com/aniketjha348?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://github.com/aniketjha348?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
 <a href="https://linkedin.com/in/aniket-jha-devops"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
 <p><strong>Learn continuously. Build deliberately. Improve consistently.</strong></p>
