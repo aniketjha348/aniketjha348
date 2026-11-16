@@ -50,93 +50,76 @@ I care about not just writing code, but also understanding how it is packaged, d
 
 ## Featured Projects
 
+### ☁️ DevOps & Cloud Projects
+
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <h3>🤖 <a href="https://github.com/aniketjha348/repomate">RepoMate</a></h3>
-      <p>An evidence-first AI contribution app that analyzes a repository task, builds a cited plan, produces a code or documentation patch, and reports real verification results. Includes a Next.js workspace and a FastAPI backend.</p>
-      <strong>Focus:</strong>
-      <ul>
-        <li>AI-assisted repository analysis and contribution planning</li>
-        <li>Evidence-grounded patches and documentation</li>
-        <li>Sandboxed verification with honest test receipts</li>
-        <li>Next.js, TypeScript, FastAPI, Docker, and CI/CD</li>
-      </ul>
-      <a href="https://github.com/aniketjha348/repomate"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore RepoMate repository" /></a>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/aniketjha348/soc-lab">Enterprise SOC Lab</a></h3>
+      <p>A production-inspired AWS security operations lab featuring Wazuh SIEM, Linux endpoint monitoring, Auditd, Suricata IDS, and MITRE ATT&amp;CK mapping.</p>
+      <strong>Focus:</strong> AWS • Linux • Wazuh • Suricata • Security monitoring
+      <p><a href="https://github.com/aniketjha348/soc-lab"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Enterprise SOC Lab repository" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔁 <a href="https://github.com/aniketjha348/Vele-CI-CD">Vele-CI-CD</a></h3>
+      <p>A containerized web application delivery project using Jenkins and Docker Compose to automate builds, deployments, and health checks.</p>
+      <strong>Focus:</strong> Jenkins • Docker • CI/CD • Webhook automation
+      <p><a href="https://github.com/aniketjha348/Vele-CI-CD"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Vele-CI-CD repository" /></a></p>
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🚀 <a href="https://github.com/aniketjha348/cicd-pipeline-project">CI/CD Pipeline Project</a></h3>
+      <p>A full-stack application project organized with separate client and server components, Docker Compose, and a GitHub Actions workflow directory.</p>
+      <strong>Focus:</strong> GitHub Actions • Docker Compose • TypeScript • Full-stack delivery
+      <p><a href="https://github.com/aniketjha348/cicd-pipeline-project"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore CI/CD Pipeline Project repository" /></a></p>
+    </td>
+  </tr>
+</table>
+
+### 💻 Software & AI Projects
+
+<table>
+  <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/aniketjha348/Supercoder">Supercoder</a></h3>
-      <p>A multi-agent AI software development toolkit with specialized skills, sub-agent orchestration, and workflow automation for coding assistants.</p>
-      <strong>Focus:</strong>
-      <ul>
-        <li>Multi-agent development workflows</li>
-        <li>Skill-based AI orchestration</li>
-        <li>CLI installation and agent integration</li>
-        <li>Software engineering productivity</li>
-      </ul>
-      <a href="https://github.com/aniketjha348/Supercoder"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Supercoder repository" /></a>
+      <h3>🤖 <a href="https://github.com/aniketjha348/repomate">RepoMate</a></h3>
+      <p>An evidence-first AI contribution app that analyzes repository tasks, builds cited plans, produces patches, and reports actual verification results.</p>
+      <strong>Focus:</strong> Next.js • TypeScript • FastAPI • AI-assisted development
+      <p><a href="https://github.com/aniketjha348/repomate"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore RepoMate repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/aniketjha348/pen-ai">PEN-AI</a></h3>
-      <p>An autonomous AI-driven penetration testing agent focused on reconnaissance, exploitation workflows, and structured security reporting.</p>
-      <strong>Focus:</strong>
-      <ul>
-        <li>LLM-assisted pentesting loops</li>
-        <li>Reconnaissance and exploitation workflows</li>
-        <li>Security reporting and reasoning</li>
-        <li>Ethical security automation</li>
-      </ul>
-      <a href="https://github.com/aniketjha348/pen-ai"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore PEN-AI repository" /></a>
+      <h3>⚡ <a href="https://github.com/aniketjha348/Supercoder">Supercoder</a></h3>
+      <p>A software development toolkit that gives AI coding assistants specialized skills, sub-agent workflows, and reusable engineering processes.</p>
+      <strong>Focus:</strong> AI agents • Developer tools • CLI • Workflow automation
+      <p><a href="https://github.com/aniketjha348/Supercoder"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Supercoder repository" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>📞 <a href="https://github.com/aniketjha348/intercept">Intercept</a></h3>
-      <p>An AI-powered call screening and scam protection application that analyzes unknown calls and messages to help users stay safe.</p>
-      <strong>Focus:</strong>
-      <ul>
-        <li>AI risk analysis for incoming communication</li>
-        <li>Android telecom integration and call screening</li>
-        <li>Voice/TTS and security reporting</li>
-        <li>Real-time threat detection</li>
-      </ul>
-      <a href="https://github.com/aniketjha348/intercept"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Intercept repository" /></a>
+      <p>An AI-powered Android call and message screening app that analyzes communication for scam and security risks.</p>
+      <strong>Focus:</strong> Android • Kotlin • Jetpack Compose • AI risk analysis
+      <p><a href="https://github.com/aniketjha348/intercept"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Intercept repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔁 <a href="https://github.com/aniketjha348/Vele-CI-CD">Vele-CI-CD</a></h3>
-      <p>A containerized web application deployment lab built around Jenkins and Docker Compose, focused on automation and health checks.</p>
-      <strong>Focus:</strong>
-      <ul>
-        <li>Jenkins pipelines</li>
-        <li>Docker and Compose</li>
-        <li>Webhook automation</li>
-        <li>Deployment monitoring</li>
-      </ul>
-      <a href="https://github.com/aniketjha348/Vele-CI-CD"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Vele-CI-CD repository" /></a>
+      <h3>🛡️ <a href="https://github.com/aniketjha348/pen-ai">PEN-AI</a></h3>
+      <p>An AI-assisted security testing project for authorized assessments, with analysis workflows and structured reporting.</p>
+      <strong>Focus:</strong> Python • AI-assisted security research • Reporting
+      <p><a href="https://github.com/aniketjha348/pen-ai"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore PEN-AI repository" /></a></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3>🧪 <a href="https://github.com/aniketjha348/home-network-security-audit">Home Network Security Audit</a></h3>
-      <p>A practical security assessment covering discovery, traffic analysis, observations, and actionable remediation steps.</p>
-      <strong>Focus:</strong>
-      <ul>
-        <li>Network discovery and service enumeration</li>
-        <li>Threat assessment and traffic inspection</li>
-        <li>Security documentation and remediation planning</li>
-        <li>Practical lab-style security analysis</li>
-      </ul>
-      <a href="https://github.com/aniketjha348/home-network-security-audit"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Home Network Security Audit repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🍎 <a href="https://github.com/aniketjha348/Fruiton">Fruiton</a></h3>
       <p>A full-stack fruit-selling application with separate frontend and backend components, run together using Docker Compose.</p>
-      <strong>Focus:</strong> Full-stack architecture • Frontend/backend separation • Containerized development
+      <strong>Focus:</strong> Full-stack architecture • Frontend/backend separation • Containers
       <p><a href="https://github.com/aniketjha348/Fruiton"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Fruiton repository" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 <a href="https://github.com/aniketjha348/home-network-security-audit">Home Network Security Audit</a></h3>
+      <p>A practical security assessment documenting network discovery, traffic analysis, findings, and remediation recommendations.</p>
+      <strong>Focus:</strong> Network security • Analysis • Technical documentation
+      <p><a href="https://github.com/aniketjha348/home-network-security-audit"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Home Network Security Audit repository" /></a></p>
     </td>
   </tr>
 </table>
