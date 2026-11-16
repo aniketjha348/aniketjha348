@@ -67,6 +67,44 @@ I care about not just writing code, but also understanding how it is packaged, d
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/aniketjha348/Supercoder">Supercoder</a></h3>
+      <p>A multi-agent AI software development toolkit with specialized skills, sub-agent orchestration, and workflow automation for coding assistants.</p>
+      <strong>Focus:</strong>
+      <ul>
+        <li>Multi-agent development workflows</li>
+        <li>Skill-based AI orchestration</li>
+        <li>CLI installation and agent integration</li>
+        <li>Software engineering productivity</li>
+      </ul>
+      <a href="https://github.com/aniketjha348/Supercoder"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Supercoder repository" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/aniketjha348/pen-ai">PEN-AI</a></h3>
+      <p>An autonomous AI-driven penetration testing agent focused on reconnaissance, exploitation workflows, and structured security reporting.</p>
+      <strong>Focus:</strong>
+      <ul>
+        <li>LLM-assisted pentesting loops</li>
+        <li>Reconnaissance and exploitation workflows</li>
+        <li>Security reporting and reasoning</li>
+        <li>Ethical security automation</li>
+      </ul>
+      <a href="https://github.com/aniketjha348/pen-ai"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore PEN-AI repository" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📞 <a href="https://github.com/aniketjha348/intercept">Intercept</a></h3>
+      <p>An AI-powered call screening and scam protection application that analyzes unknown calls and messages to help users stay safe.</p>
+      <strong>Focus:</strong>
+      <ul>
+        <li>AI risk analysis for incoming communication</li>
+        <li>Android telecom integration and call screening</li>
+        <li>Voice/TTS and security reporting</li>
+        <li>Real-time threat detection</li>
+      </ul>
+      <a href="https://github.com/aniketjha348/intercept"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Intercept repository" /></a>
+    </td>
+    <td width="50%" valign="top">
       <h3>🔁 <a href="https://github.com/aniketjha348/Vele-CI-CD">Vele-CI-CD</a></h3>
       <p>A containerized web application deployment lab built around Jenkins and Docker Compose, focused on automation and health checks.</p>
       <strong>Focus:</strong>
@@ -78,15 +116,17 @@ I care about not just writing code, but also understanding how it is packaged, d
       </ul>
       <a href="https://github.com/aniketjha348/Vele-CI-CD"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Vele-CI-CD repository" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/aniketjha348/home-network-security-audit">Home Network Security Audit</a></h3>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧪 <a href="https://github.com/aniketjha348/home-network-security-audit">Home Network Security Audit</a></h3>
       <p>A practical security assessment covering discovery, traffic analysis, observations, and actionable remediation steps.</p>
       <strong>Focus:</strong>
       <ul>
-        <li>Nmap and service discovery</li>
-        <li>Traffic inspection</li>
-        <li>Security analysis</li>
-        <li>Risk documentation</li>
+        <li>Network discovery and service enumeration</li>
+        <li>Threat assessment and traffic inspection</li>
+        <li>Security documentation and remediation planning</li>
+        <li>Practical lab-style security analysis</li>
       </ul>
       <a href="https://github.com/aniketjha348/home-network-security-audit"><img src="https://img.shields.io/badge/Explore-Repository-1D4ED8?style=flat-square&logo=github" alt="Explore Home Network Security Audit repository" /></a>
     </td>
